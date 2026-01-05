@@ -32,7 +32,7 @@ resource "aws_internet_gateway" "internetgateway-cre" {
 resource "aws_route_table_association" "rbassn-cre" {
     count = local.value
     route_table_id =aws_route_table.routetable-cre.id 
-    subnet_id = aws_subnet.subnet-cre[0].id
+    subnet_id = aws_subnet.subnet-cre[1].id
 }
 resource "aws_security_group" "myownsecuritygrp" {
     name="openallsg"
